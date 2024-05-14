@@ -8,6 +8,4 @@
 | Backend  | Deactivation| Plugin Deactivation | [Refer](https://github.com/10up/ads-txt/wiki/Testing-Instructions-for-Critical-Flows#plugin-deactivation)   |      |
 | Backend  | Error Handling| Error Handling | [Refer](https://github.com/10up/ads-txt/wiki/Testing-Instructions-for-Critical-Flows#error-handling)   |      |
 | Backend  | Compatibility | Compatibility | [Refer](https://github.com/10up/ads-txt/wiki/Testing-Instructions-for-Critical-Flows#compatibility)   |      |
-| Backend  | Performance | Performance |[Refer](https://github.com/10up/ads-txt/wiki/Testing-Instructions-for-Critical-Flows#performance)   |      |
-                      |      |
-
+| Backend  | Performance | Performance |[Refer](https://github.com/10up/ads-txt/wiki/Testing-Instructions-for-Critical-Flows#performance)   |      
