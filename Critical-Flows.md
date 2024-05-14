@@ -1,11 +1,11 @@
 
-
-
-
+**User Type | Flow Area | Flow Name | Testing Instruction | E2E Status**
 Backend | Installation | Can activate the plugin without any error | Refer
 
-<br class="Apple-interchange-newline">User Type	Flow Area	Flow Name	Testing Instruction	E2E Status
-Backend	Installation	Can activate the plugin without any error	[Refer](https://github.com/10up/safe-redirect-manager/wiki/Testing-instructions-for-critical-flows#can-activate-the-plugin-without-any-error)
+
+
+
+
 
 
 
