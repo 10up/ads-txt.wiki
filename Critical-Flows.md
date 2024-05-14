@@ -1,7 +1,7 @@
-
-**User Type | Flow Area | Flow Name | Testing Instruction | E2E Status**
-Backend | Installation | Can activate the plugin without any error | Refer
-
+| User Type | Flow Area                             | Flow Name                                                                     | Testing Instruction                                                                                                                                                                        | E2E Status |
+|-----------|---------------------------------------|-------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|
+| Backend  | Installation                          | Can activate the plugin without any error                                     | [Refer](https://github.com/10up/safe-redirect-manager/wiki)
+|      |
 
 
 
